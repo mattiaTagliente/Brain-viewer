@@ -33,6 +33,5 @@ docs/orchestration/**/*.log
 
 # Agent infrastructure (junctions, hard-link mirrors)
 .agent/
-AGENTS.md
 GEMINI.md
 opencode.json
